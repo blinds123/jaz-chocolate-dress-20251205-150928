@@ -636,9 +636,9 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif}
 
 <!-- Mobile Sticky CTA -->
 <div class="sticky-cta-mobile" id="stickyCTA">
-  <button class="cta-btn cta-primary" onclick="handleAddToCart('primary')" style="width:100%;padding:16px;font-size:16px;min-height:56px;margin-bottom:0">
-    <span style="font-size:18px">ADD TO CART - $59</span>
-    <div class="btn-subtitle" style="font-size:11px">Free Shipping - Ships Today</div>
+  <button class="cta-btn cta-primary" onclick="handleStickyCTA()" style="width:100%;padding:16px;font-size:16px;min-height:56px;margin-bottom:0">
+    <span style="font-size:18px">PRE-ORDER - $19</span>
+    <div class="btn-subtitle" style="font-size:11px">Ships in 2-3 Weeks - Save $40</div>
   </button>
 </div>
 
@@ -786,7 +786,7 @@ function switchMainImage(src, thumbElement) {
 }
 
 // Size and Cart Functions
-window.selectedSize = null;
+window.selectedSize = 'M'; // M is pre-selected in HTML
 window.currentOrderType = null;
 
 function selectSize(button, size) {
@@ -882,6 +882,27 @@ function handleAddToCart(type) {
   }
 }
 
+// Sticky CTA handler - checks for size selection
+function handleStickyCTA() {
+  // Check if size is selected
+  if (!window.selectedSize) {
+    // Scroll to size selector
+    const sizeSection = document.querySelector('.size-btn');
+    if (sizeSection) {
+      sizeSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      // Highlight the size buttons briefly
+      const sizeButtons = document.querySelectorAll('.size-btn:not(:disabled)');
+      sizeButtons.forEach(btn => {
+        btn.style.animation = 'pulse 0.5s ease 2';
+      });
+    }
+    return;
+  }
+
+  // Size is selected, show order bump popup for pre-order
+  window.currentOrderType = 'secondary';
+  showOrderBumpPopup('secondary');
+}
 
 function showOrderBumpPopup(type) {
   const basePrice = type === 'primary' ? 59 : 19;
