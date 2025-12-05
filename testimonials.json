@@ -1,0 +1,251 @@
+{
+  "testimonials": [
+    {
+      "name": "Emma K.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "this chocolate dress is literally living in my head rent free 🖤 the lace detail is SO pretty and the satin skirt moves like a dream",
+      "date": "2 days ago",
+      "img": 0
+    },
+    {
+      "name": "Olivia M.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "was nervous about sizing but omg it fits like it was made for me!! the lace bodice is so flattering and the chocolate color is chef's kiss",
+      "date": "5 days ago",
+      "img": 1
+    },
+    {
+      "name": "Ava Chen",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "the quality of this dress??? insane. the lace is delicate but sturdy, the satin skirt feels so luxurious. literally thought it would be $500+",
+      "date": "1 week ago",
+      "img": 2
+    },
+    {
+      "name": "Mia R.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "worth every single penny no cap 💯 wore it to a cocktail party and felt like THAT girl. the chocolate brown is so elegant",
+      "date": "1 week ago",
+      "img": 3
+    },
+    {
+      "name": "Isabella P.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "wasn't sure chocolate was my color but the way this dress changed my mind??? obsessed. the lace detail at the waist is everything",
+      "date": "3 days ago",
+      "img": 4
+    },
+    {
+      "name": "Sophia L.",
+      "platform": "facebook",
+      "rating": 5,
+      "text": "wore it to my cousin's wedding and literally everyone asked where I got it! the maxi length is perfect and the satin skirt photographs beautifully",
+      "date": "2 weeks ago",
+      "img": 5
+    },
+    {
+      "name": "Charlotte W.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "obsessed obsessed obsessed ✨ the v-neck is so flattering and the chocolate brown looks good on literally everyone",
+      "date": "4 days ago",
+      "img": 6
+    },
+    {
+      "name": "Amelia T.",
+      "platform": "instagram",
+      "rating": 4,
+      "text": "gorgeous dress!! the lace is stunning and I got so many compliments. only minus is I wish the straps were slightly adjustable but honestly still love it",
+      "date": "1 week ago",
+      "img": 7
+    },
+    {
+      "name": "Harper B.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "the fabric feels SO expensive!! 60% acetate 40% polyester but it's giving silk vibes. the lace overlay is chef's kiss",
+      "date": "6 days ago",
+      "img": 8
+    },
+    {
+      "name": "Ella S.",
+      "platform": "google",
+      "rating": 5,
+      "text": "I'm 5'7 and was worried about the length but it's perfect! hits right at my ankles. the chocolate color is so rich and the lace bodice is beautiful quality",
+      "date": "1 week ago",
+      "img": 9
+    },
+    {
+      "name": "Luna H.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "this dress is IT 🖤 wore it on a date and he couldn't stop staring lol. the satin skirt moves so beautifully when you walk",
+      "date": "3 days ago",
+      "img": 10
+    },
+    {
+      "name": "Scarlett G.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "literally the most beautiful dress I own??? the lace panel at the midriff is so pretty and the chocolate brown is such a vibe",
+      "date": "5 days ago",
+      "img": 11
+    },
+    {
+      "name": "Grace Y.",
+      "platform": "facebook",
+      "rating": 5,
+      "text": "Was hesitant about the price but honestly this dress is an investment piece. The quality is incredible - the lace is delicate, the satin feels amazing. Already planning what event to wear it to next!",
+      "date": "2 weeks ago",
+      "img": 12
+    },
+    {
+      "name": "Chloe F.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "the way I've worn this to THREE different events already and it still feels special every time 💫 chocolate brown is so underrated",
+      "date": "1 week ago",
+      "img": 13
+    },
+    {
+      "name": "Zoe M.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "besties I'm telling you this dress is THAT dress. the lace detail, the silky feel, the perfect maxi length... it's giving main character energy",
+      "date": "4 days ago",
+      "img": 14
+    },
+    {
+      "name": "Lily N.",
+      "platform": "google",
+      "rating": 4,
+      "text": "Beautiful dress! The chocolate brown is deeper than in photos (in a good way) and the lace quality is amazing. Runs slightly large but still wearable. Would definitely recommend!",
+      "date": "1 week ago",
+      "img": 15
+    },
+    {
+      "name": "Madison V.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "I'm usually a dress skeptic but this??? obsessed. the v-neck is flattering without being too much and the satin skirt is so flowy",
+      "date": "6 days ago",
+      "img": 16
+    },
+    {
+      "name": "Layla K.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "ordered this for my graduation dinner and I'm so glad I did!! the chocolate color photographs SO well and the lace is gorgeous in person ✨",
+      "date": "2 weeks ago",
+      "img": 17
+    },
+    {
+      "name": "Aria J.",
+      "platform": "facebook",
+      "rating": 5,
+      "text": "This dress exceeded every expectation. The fabric is soft and luxurious, the lace bodice is intricate and beautiful, and I wore it to a formal event feeling like a million bucks. Don't sleep on this one!",
+      "date": "3 weeks ago",
+      "img": 18
+    },
+    {
+      "name": "Riley D.",
+      "platform": "tiktok",
+      "rating": 5,
+      "text": "no bc the compliments I got wearing this??? literally non-stop. the chocolate brown with the lace is such a gorgeous combo",
+      "date": "5 days ago",
+      "img": 19
+    },
+    {
+      "name": "Zoey C.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "wasn't sure about buying another maxi dress but this one is different!! the lace midriff panel is so unique and the satin skirt doesn't wrinkle 🙌",
+      "date": "1 week ago",
+      "img": 20
+    },
+    {
+      "name": "Nora W.",
+      "platform": "trustpilot",
+      "rating": 5,
+      "text": "Absolutely stunning dress. The chocolate brown is such an elegant color, the lace work is delicate and high-quality, and the satin skirt drapes beautifully. Wore it to a wedding and received compliments all night. Fast shipping too!",
+      "date": "2 weeks ago",
+      "img": 21
+    },
+    {
+      "name": "Hannah L.",
+      "platform": "tiktok",
+      "rating": 4,
+      "text": "love this dress sm!! the lace is beautiful and the chocolate color is so rich. only thing is I wish it came with a slip but I just added one underneath",
+      "date": "3 days ago",
+      "img": 22
+    },
+    {
+      "name": "Ellie R.",
+      "platform": "instagram",
+      "rating": 5,
+      "text": "this dress makes me feel so elegant and put together 🖤 the spaghetti straps are adjustable and the lace hem detail at the bottom is gorgeous",
+      "date": "1 week ago",
+      "img": 23
+    },
+    {
+      "name": "Evelyn S.",
+      "platform": "facebook",
+      "rating": 5,
+      "text": "Initially worried about whether a chocolate brown dress would work for me, but it's now my favorite piece in my wardrobe. The lace detailing is exquisite, the fit is flattering, and I've worn it to brunches, dinners, and even a gallery opening. So versatile!",
+      "date": "3 weeks ago",
+      "img": 24
+    }
+  ],
+  "featured_reviews": [
+    {
+      "name": "Sophia R.",
+      "platform": "instagram",
+      "platformColor": "#E4405F",
+      "rating": 5,
+      "text": "I was SO nervous ordering online... But this dress? Absolutely stunning. The chocolate brown is so rich and elegant, the lace bodice is delicate but well-made, and the satin skirt drapes perfectly. Wore it to my best friend's wedding and got so many compliments. If you're on the fence, just get it!",
+      "helpful": 127,
+      "verified": true
+    },
+    {
+      "name": "Maya Chen",
+      "platform": "tiktok",
+      "platformColor": "#000000",
+      "rating": 5,
+      "text": "okay so I was skeptical about the price point but the quality is INSANE. the lace detail is intricate, the satin feels luxurious (not cheap at all), and the chocolate color is so sophisticated. literally feels like a designer piece. worth every cent no cap 💯",
+      "helpful": 94,
+      "verified": true
+    },
+    {
+      "name": "Jessica M.",
+      "platform": "facebook",
+      "platformColor": "#1877F2",
+      "rating": 5,
+      "text": "I'm usually between sizes and was worried about fit, but this dress is so forgiving! The lace bodice is stretchy enough to be comfortable but structured enough to be supportive. The maxi length is perfect - not too long, not too short. Wore it to a cocktail party and felt amazing all night.",
+      "helpful": 81,
+      "verified": true
+    },
+    {
+      "name": "Ava Williams",
+      "platform": "google",
+      "platformColor": "#4285F4",
+      "rating": 5,
+      "text": "This dress is incredibly versatile. I've worn it to a wedding (with heels and statement jewelry), a date night (with strappy sandals), and even dressed it down for brunch (with a denim jacket). The chocolate brown works for any season and the lace-to-satin combo is chef's kiss. Best purchase I've made this year!",
+      "helpful": 103,
+      "verified": true
+    },
+    {
+      "name": "Isabella P.",
+      "platform": "instagram",
+      "platformColor": "#E4405F",
+      "rating": 5,
+      "text": "I wasn't sure chocolate brown was 'my color' but this dress converted me!! The shade is so flattering and the lace detail at the waist creates such a beautiful silhouette. Got asked for the link by literally 5 different people at the event I wore it to. The fabric quality is unreal - feels way more expensive than it is 🖤✨",
+      "helpful": 115,
+      "verified": true
+    }
+  ]
+}
